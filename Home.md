@@ -1,1 +1,1 @@
-
+Rsauce was an early project of mine to learn engine dev. I've moved on to bigger and better things, and this is only here as personal documentation of one of my former projects, or for others to learn from, so check out my [main page](https://github.com/CrockettScience) for more recent ventures :)
