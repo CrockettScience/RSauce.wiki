@@ -87,6 +87,3 @@ So to summarize the **game loop**:
 2. **PREDRAW** - Draws all the backgrounds in the current `Scene`s `BackgroundAttribute`, if it has one.
 3. **DRAW** - Executes all `DrawSystem`s active in the engine, in order of their priority value, including `RenderSystem`, which renders all entities with a `DrawComponent`.
 4. **POSTDRAW** - Draws all the foregrounds in the current `Scene`s `BackgroundAttribute`, if it has one.
-
-### The EntitySubscriber Interface
-Coming soon...
